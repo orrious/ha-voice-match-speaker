@@ -7,5 +7,5 @@
   "documentation": "https://github.com/dcshoes23/ha-voice-match-speaker",
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/dcshoes23/ha-voice-match-speaker/issues",
-  "version": "0.2.2"
+  "version": "0.3.0-beta.1"
 }

@@ -8,19 +8,19 @@ This custom integration keeps [Wyoming Voice Match](https://github.com/jxlarrea/
 - Voice Match configured with `TAG_SPEAKER=true` and at least one enrolled speaker.
 - Home Assistant’s built-in conversation agent is sufficient. An additional agent is optional.
 
-Tested on Home Assistant Core 2026.9.2.
+Built-in agent setup and speaker lookup tested on Home Assistant Core 2026.12.2 with simulated Wyoming responses.
 
 ## Install and configure
 
 ### HACS
 
-[![Open your Home Assistant instance and open this repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dcshoes23&repository=ha-voice-match-speaker&category=integration)
+[![Open your Home Assistant instance and open this repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=orrious&repository=ha-voice-match-speaker&category=integration)
 
 Install this integration as a [HACS custom repository](https://www.hacs.dev/docs/faq/custom_repositories/):
 
 1. In Home Assistant, open **HACS**, select the three-dot menu in the upper-right corner, then **Custom repositories**.
-2. Enter `https://github.com/dcshoes23/ha-voice-match-speaker`, select **Integration** as the type, and select **Add**.
-3. Find **Voice Match Speaker** in HACS, open it, and select **Download**.
+2. Enter `https://github.com/orrious/ha-voice-match-speaker`, select **Integration** as the type, and select **Add**.
+3. Find **Voice Match Speaker** in HACS, open it, enable beta versions and download **0.3.0-beta.1**.
 4. Restart Home Assistant.
 
 ### Manual installation
